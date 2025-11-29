@@ -1,8 +1,8 @@
 <div align="center"> <h1>BANK LOAN ANALYSIS </h1> </div>
 
-<div align="center"><h5>Summary Dashboard</h5><img src="https://github.com/Batchaaaaan/Excel_Projects/blob/main/bank-loan-analysis-dashboard/images/summary_dashboard.png"></div>
+<div align="center"><h5>Summary Dashboard</h5><img src="images/summary_dashboard.png"></div>
 
-<div align="center"><h5>Overview Dashboard</h5><img src="https://github.com/Batchaaaaan/Excel_Projects/blob/main/bank-loan-analysis-dashboard/images/overview_dashboard.png"></div>
+<div align="center"><h5>Overview Dashboard</h5><img src="images/overview_dashboard.png"></div>
 
 
 ### PROJECT OVERVIEW
@@ -48,7 +48,7 @@ The table below shows the structure of the dataset
 #### Sample Statistics and Visualization
 
 - **Provide the total number of loan applications, the total funded amount, the total amount received, the average interest rate, and the average debt-to-income (DTI) ratio.**
-<div align="center"><img src="https://github.com/Batchaaaaan/Excel_Projects/blob/main/bank-loan-analysis-dashboard/images/visual1.png"></div>
+<div align="center"><img src="images/visual1.png"></div>
 
   The business has a total of 38,576 loan applications, representing a diverse range of borrowers and loan types. Out of these applications, the total funded amount—the actual amount disbursed by lenders—amounts to approximately $435.8 million.
   
@@ -60,14 +60,14 @@ The table below shows the structure of the dataset
   A lower DTI suggests that a borrower has a well-balanced debt load in relation to their income, increasing their likelihood of loan approval. Conversely, a higher DTI may indicate financial strain, making lenders more cautious in extending credit.
 
 - **What percentage of loans are classified as good vs. bad?**
-<div align="center"><img src="https://github.com/Batchaaaaan/Excel_Projects/blob/main/bank-loan-analysis-dashboard/images/visual2.png"></div>
+<div align="center"><img src="images/visual2.png"></div>
 
   The business reveals a clear distinction between good and bad loan applications. Out of the total 38,576 applications, 33,243 were classified as good loans, indicating borrowers who successfully met their repayment obligations. In contrast, 5,333 applications were categorized as bad loans, representing cases where borrowers either defaulted or struggled with repayments.
 
   When expressed as percentages, good loans account for approximately 86.1% of all applications, demonstrating a strong majority of successful repayments. Meanwhile, bad loans make up around 13.82%, highlighting a portion of borrowers who faced financial challenges.
 
 -	**What is the trend in loan application by month?**
-<div align="center"> <img src="https://github.com/Batchaaaaan/Excel_Projects/blob/main/bank-loan-analysis-dashboard/images/visual3.png"> </div>
+<div align="center"> <img src="images/visual3.png"> </div>
 
 The loan application data reveals a steady increase in the number of applications throughout the year, with the highest recorded in December (4,314) and the lowest in February (2,279). The early months of the year, particularly January and February.
 
@@ -76,7 +76,7 @@ As the year progresses, there is a gradual increase in loan applications. From A
 Overall, the data suggests a seasonal pattern in loan applications, where demand is lowest in the first quarter, stable in the middle of the year, and highest in the last quarter.
 
 - **What are the most common loan purposes?**
-  <div align="center"> <img src="https://github.com/Batchaaaaan/Excel_Projects/blob/main/bank-loan-analysis-dashboard/images/visual4.png"> </div>
+  <div align="center"> <img src="images/visual4.png"> </div>
 
   The most common loan purpose is debt consolidation, with 18,214 applications, indicating that many borrowers seek to manage existing debts by merging multiple liabilities into a single loan. This suggests that a significant portion of loan applicants are looking for financial relief and better repayment structures.
 
@@ -87,7 +87,7 @@ Overall, the data suggests a seasonal pattern in loan applications, where demand
   Overall, the data highlights that most borrowers use loans for financial restructuring (debt consolidation and credit card payments) or major life expenses (home improvement, business, and car purchases).
 
 - **Which state have the highest/lowest loan applications?**
-  <div align="center"> <img src="https://github.com/Batchaaaaan/Excel_Projects/blob/main/bank-loan-analysis-dashboard/images/visual5.png"> </div>
+  <div align="center"> <img src="images/visual5.png"> </div>
 
   The distribution of loan applications across U.S. states reveals significant variations in borrowing demand, likely influenced by population size, economic activity, and cost of living. California (6,894 applications) leads by a substantial margin, followed by New York (3,701), Florida (2,773), Texas (2,664), and New Jersey (1,822). These states are known for their large populations, higher cost of living, and dynamic economies, which could drive a greater need for financial assistance through loans.
 
